@@ -48,7 +48,7 @@ cust AS (
   SELECT `Customer ID`,
          COUNT(DISTINCT Invoice) AS freq,
          SUM(`Total Revenue`) AS mon,
-         FLOOR(TIMESTAMPDIFF(SECOND, MAX(InvoiceDate), '2011-12-04 13:15:00') / 86400) AS rec
+         FLOOR(TIMESTAMPDIFF(SECOND, MAX(InvoiceDate), (SELECT MAX(InvoiceDate) FROM uk_retail_cleaned_db.retail_cleaned_full)) / 86400) AS rec
   FROM retail_cleaned_full
   GROUP BY `Customer ID`
 ),

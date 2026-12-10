@@ -239,6 +239,7 @@ Global-E-Commerce-Intelligence-Dashboard/
 │   └── variance_yoy_trend.png
 │
 ├── 2. SQL_Workbook/
+│   ├── 0. Create_Table.sql
 │   ├── 1. EDA_5_Queries_in_SQL.sql
 │   ├── 2. RFM_Queries_in_SQL.sql
 │   ├── 3. Cohort_Analysis_in_SQL.sql
@@ -278,7 +279,7 @@ The cleaned transaction dataset (`07. 1_retail_cleaned_full_fixed.zip`, 764,249 
 
    Tested with Python 3.11.4. Open `Global_E-Commerce_Intelligence_Dashboard_python.ipynb` and select **Kernel → Restart & Run All**.
 
-3. **Run MySQL Scripts:** Download `07. 1_retail_cleaned_full_fixed.zip` from the OneDrive folder above and extract `1_retail_cleaned_full_fixed.csv`, import it into `uk_retail_cleaned_db.retail_cleaned_full`, and execute the scripts in `2. SQL_Workbook/` sequentially (`1` through `6`).
+3. **Run MySQL Scripts:** Download `07. 1_retail_cleaned_full_fixed.zip` from the OneDrive folder above and extract `1_retail_cleaned_full_fixed.csv`. Run `0. Create_Table.sql` to create the database and table, import the CSV into `uk_retail_cleaned_db.retail_cleaned_full` (MySQL Workbench: right-click the table, then Table Data Import Wizard), and execute the scripts in `2. SQL_Workbook/` sequentially (`1` through `6`).
 
 ## License
 
