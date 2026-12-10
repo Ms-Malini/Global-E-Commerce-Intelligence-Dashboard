@@ -249,6 +249,7 @@ Global-E-Commerce-Intelligence-Dashboard/
 ├── 4. PowerBI_Workbook/
 │   └── Global E-Commerce Intelligence Dashboard_Malini_S.pbix
 │
+├── LICENSE
 ├── requirements.txt
 └── README.md
 ```
@@ -267,7 +268,7 @@ The cleaned transaction dataset (`07. 1_retail_cleaned_full_fixed.zip`, 764,249 
 
 ## How to Reproduce
 
-1. **Download Raw Data:** Obtain the *Online Retail II* dataset from the [UCI Machine Learning Repository](https://archive.ics.uci.edu/dataset/502/online+retail+ii), merge both sheets, and save as `retail_online_data.csv` in the notebook directory.
+1. **Download Raw Data:** Obtain the *Online Retail II* dataset from the [UCI Machine Learning Repository](https://archive.ics.uci.edu/dataset/502/online+retail+ii), merge both sheets, and save as `retail_online_data.csv` in the notebook directory. The UCI file has 1,067,371 rows across two sheets, and this project uses the first 1,048,575 rows in sheet order (Excel's row limit, ending 4 Dec 2011 13:15). To match every figure here, keep exactly those rows, for example with `df = df.iloc[:1048575]` after concatenating both sheets in order.
 
 2. **Run Python Pipeline:**
 
@@ -275,9 +276,13 @@ The cleaned transaction dataset (`07. 1_retail_cleaned_full_fixed.zip`, 764,249 
    pip install -r requirements.txt
    ```
 
-   Open `Global_E-Commerce_Intelligence_Dashboard_python.ipynb` and select **Kernel → Restart & Run All**.
+   Tested with Python 3.11.4. Open `Global_E-Commerce_Intelligence_Dashboard_python.ipynb` and select **Kernel → Restart & Run All**.
 
 3. **Run MySQL Scripts:** Download `07. 1_retail_cleaned_full_fixed.zip` from the OneDrive folder above and extract `1_retail_cleaned_full_fixed.csv`, import it into `uk_retail_cleaned_db.retail_cleaned_full`, and execute the scripts in `2. SQL_Workbook/` sequentially (`1` through `6`).
+
+## License
+
+Code and documentation: MIT License (see `LICENSE`). The Online Retail II dataset belongs to its original publishers (UCI Machine Learning Repository) and keeps its own license.
 
 ## Author
 
